@@ -138,8 +138,3 @@ Customer Churn Prediction/
 - Model/encoder filenames may differ in hyperparameter tuning or regression cases.
 
 ---
-
-## Authors
-- Project by [Your Name Here]
-
-If you find this helpful, feedback is welcome!
